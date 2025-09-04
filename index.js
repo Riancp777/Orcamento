@@ -20,7 +20,7 @@ app.use(bodyParser.urlencoded({extended: false}));
 app.use(bodyParser.json());
 
 app.use(UserController);
-app.use(User);
+
 
 app.listen(8080, () => {
     console.log("O servidor está rodando!")

@@ -1,4 +1,4 @@
-const {Sequelize} = require("sequelize");
+const Sequelize = require("sequelize");
 
 const connection = new Sequelize('orçamento','root','Rcp9482',{
     host: 'localhost',
